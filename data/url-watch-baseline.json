@@ -2,60 +2,60 @@
   "version": 1,
   "entries": {
     "opt-apple_one_individual": {
-      "hash": "23934e0c92c7799f424590230b0a72b4f920b23fa6a94ee16ccbe1fdda0ff60f",
+      "hash": "45c58317000b2a599962319b5b001c5aaea4750addc3ceee71904d0399dcb24d",
       "url": "https://www.apple.com/apple-one/",
       "label": "Apple One Individual",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
       "byteLength": 168386
     },
     "opt-crunchyroll_direct": {
-      "hash": "21d3385324b37744a045f798a363405e7f3ed3851c618ef76fcba36fab588ea0",
+      "hash": "114270b7379e4bd8feef6ac0b844a9db96bbdbcc0085765c46ca878f50472a2d",
       "url": "https://www.crunchyroll.com/premium",
       "label": "Crunchyroll Fan",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
       "byteLength": 8579
     },
     "opt-disney_hulu_bundle": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Disney+, Hulu Bundle (With Ads)",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-disney_hulu_bundle_promo": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Disney+, Hulu Bundle promo",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-disney_hulu_espn_unlimited_bundle": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Disney+, Hulu, ESPN Unlimited Bundle",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-fubo_promo": {
-      "hash": "f1a29d623eb43e1861d1472f4de9ae3e034186c75b08a76cc475da1c0eedbcbf",
+      "hash": "167d9dfa2e8b9450f10daaf4aefa086e0f21916d424a12c457e769154d403ce1",
       "url": "https://www.fubo.tv/welcome/plans",
       "label": "Fubo Sports + News — first month promo",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 1001947
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 974809
     },
     "opt-hulu_live_tv_direct": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Hulu + Live TV (With Ads)",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-instacart_peacock": {
-      "hash": "a22fae94a418e9a0be9e5c4f6e87372675d5ace2fcd64ae3739f43be4aaee662",
+      "hash": "ab460f7dcc14bb0b5c86cca326c35f91bcde9064d43965babda145d63e444c12",
       "url": "https://www.instacart.com/instacart-plus",
       "label": "Peacock Premium included with Instacart+",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 631968
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 703878
     },
     "opt-max_direct": {
       "hash": "33b8d8b722fee66651b614e568e48053c9d8e8e45c3b06345eb57c643d775e9b",
@@ -65,123 +65,123 @@
       "byteLength": 499451
     },
     "opt-netflix_direct": {
-      "hash": "14dc0bdcd96826f830a041e904a95bffa81dc5b0a545f00d4b4d7ceafee09b88",
+      "hash": "1a2171312799e08cd5deae7b9bba2d6933bac6ca5a6622952a7611aa027fcb2a",
       "url": "https://www.netflix.com/ads-plan",
       "label": "Netflix Standard with Ads",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 559890
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 559884
     },
     "opt-paramount_direct": {
-      "hash": "139af6e2de11a62659874f1e141bf8202dd0dffd7fbd7e2772165fe79fc4ed8f",
+      "hash": "2feb5415dc13db60b8a2dc5daaa0d5f79b73168fcad495f41b8531a893d4776d",
       "url": "https://www.paramountplus.com/",
       "label": "Paramount+ Essential",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 487636
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 487679
     },
     "opt-peacock_direct": {
-      "hash": "288393bfcc994b23b3d5bfe5e2692f019943aa5d134a78d468f264db2c4e1192",
+      "hash": "1b9c7c7a89f108182ddd50e682960ab7ffcab90437607f7e4c56cd9d740ae27f",
       "url": "https://www.peacocktv.com/plans/all-monthly",
       "label": "Peacock Premium",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 454760
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 454695
     },
     "opt-philo_bundle_plus": {
-      "hash": "86f666c2399d0a7cd6611296a4f5c22e38a822a03a1601667bf0f839ebcef9fd",
+      "hash": "eb472235b6de60c2daa141786127f20e674cbc69b692085bec5ca42f9cd3bd06",
       "url": "https://www.philo.com/go/pricing",
       "label": "Philo Bundle+",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 337032
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 337153
     },
     "opt-philo_essential_direct": {
-      "hash": "86f666c2399d0a7cd6611296a4f5c22e38a822a03a1601667bf0f839ebcef9fd",
+      "hash": "eb472235b6de60c2daa141786127f20e674cbc69b692085bec5ca42f9cd3bd06",
       "url": "https://www.philo.com/go/pricing",
       "label": "Philo Essential",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 337032
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 337153
     },
     "opt-sling_blue_direct": {
-      "hash": "74406319caf3ad968858818243a3309750a380b6b8b3d0b599bab45763e1e8e5",
+      "hash": "bd76647113c8693e780cf2ca0e155674044be689f9257cb5ac737190738e5e5c",
       "url": "https://www.sling.com/service/compare-plans",
       "label": "Sling Blue (monthly)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 147150
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 147219
     },
     "opt-sling_orange_blue_promo": {
-      "hash": "17c7e877500788faa754336a8cd4f137ee49b83e958772c0eec5ebf768b1f7ea",
+      "hash": "7368f370aeae5ed48c61a6f697ccf19ef08b5ce1728069fe0e45da1f93da5dc8",
       "url": "https://www.sling.com/deals",
       "label": "Sling Orange & Blue — first month promo",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 109161
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 109230
     },
     "opt-sling_orange_direct": {
-      "hash": "74406319caf3ad968858818243a3309750a380b6b8b3d0b599bab45763e1e8e5",
+      "hash": "bd76647113c8693e780cf2ca0e155674044be689f9257cb5ac737190738e5e5c",
       "url": "https://www.sling.com/service/compare-plans",
       "label": "Sling Orange (monthly)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 147150
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 147219
     },
     "opt-starz_direct": {
-      "hash": "d52c3960d6b5f1cdd8ff5d4e561be2af1ab4620933347be047eeac7a9e3ffde2",
+      "hash": "82713172773cccfc2d3496217fb9b50a54ef4cc00674ebfa594df903e69cbf16",
       "url": "https://www.starz.com/us/en/buy",
       "label": "STARZ (monthly)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
       "byteLength": 100640
     },
     "opt-starz_promo": {
-      "hash": "d52c3960d6b5f1cdd8ff5d4e561be2af1ab4620933347be047eeac7a9e3ffde2",
+      "hash": "82713172773cccfc2d3496217fb9b50a54ef4cc00674ebfa594df903e69cbf16",
       "url": "https://www.starz.com/us/en/buy",
       "label": "STARZ — 75% off monthly (3 months)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
       "byteLength": 100640
     },
     "opt-tmobile_apple_tv_discount": {
-      "hash": "24931ced17026084d41a7cd368e023ff93922b95b4e70a7f24aef034ea288a26",
+      "hash": "054ba7bb82d4c94cac26dd5dcb140c3053b7c939caa9fa8d5f72e2a175a1bf33",
       "url": "https://www.t-mobile.com/tv-streaming/apple-tv-plus-deal/faq",
       "label": "T-Mobile Apple TV benefit",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 430952
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 430946
     },
     "opt-tmobile_netflix_on_us": {
-      "hash": "541ad0dcd93ea5e41c8887826b679a693d7f4f6612ffab470ae02f1528133a2b",
+      "hash": "ef4766cd3379016b6187efba1e23e3783293d78998c1a2f2e84f4838a0cacecd",
       "url": "https://www.t-mobile.com/tv-streaming/netflix-on-us",
       "label": "T-Mobile Netflix Standard with Ads (On Us)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 545855
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 545849
     },
     "opt-verizon_disney_bundle": {
-      "hash": "c7268ff59056159a6f1564d84ceff90820273d11935f8bfd240619453def9eaf",
+      "hash": "4090f3f81ba4c55dadbc2842d39140d92ab25542773dfb10dda8531d5c904ac0",
       "url": "https://www.verizon.com/support/disney-bundle-perk-faqs/",
       "label": "Verizon Disney+, Hulu, ESPN+ perk",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 247270
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 247261
     },
     "opt-verizon_netflix_max_current": {
-      "hash": "be043db548715bbad02f72c3d8625fd14b01bf980a23a5e3ccaffb4d38c18a33",
+      "hash": "bc1584cb1dc7e679efb46a3bdda3df3fd13e2cb784ca37d253330dd0cea5e8e3",
       "url": "https://www.verizon.com/support/netflix-max-perk-faqs/",
       "label": "Verizon Netflix + Max perk",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 279529
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 279541
     },
     "opt-verizon_netflix_max_future": {
-      "hash": "be043db548715bbad02f72c3d8625fd14b01bf980a23a5e3ccaffb4d38c18a33",
+      "hash": "bc1584cb1dc7e679efb46a3bdda3df3fd13e2cb784ca37d253330dd0cea5e8e3",
       "url": "https://www.verizon.com/support/netflix-max-perk-faqs/",
       "label": "Verizon Netflix + Max perk",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 279529
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 279541
     },
     "opt-walmart_paramount": {
-      "hash": "0f5cb8a2b03085201de61487d6ded8228de42fcc9e9c4b9ffe0d48884d9ec7d7",
+      "hash": "78cc94406ae60c0f9af25e8317f4227cc1ddb2d2bb281d89b09097afb493f640",
       "url": "https://www.walmart.com/help/article/walmart-benefits-streaming-services/35624ec8e133496ab647a398a90cf779",
       "label": "Paramount+ Essential included with Walmart+",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 292634
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 292632
     },
     "opt-walmart_peacock": {
-      "hash": "0f5cb8a2b03085201de61487d6ded8228de42fcc9e9c4b9ffe0d48884d9ec7d7",
+      "hash": "78cc94406ae60c0f9af25e8317f4227cc1ddb2d2bb281d89b09097afb493f640",
       "url": "https://www.walmart.com/help/article/walmart-benefits-streaming-services/35624ec8e133496ab647a398a90cf779",
       "label": "Peacock Premium included with Walmart+",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 292634
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 292632
     },
     "opt-xfinity_streamsaver": {
       "hash": "c93fd2d4b45c2cd46526a53e107f5b7e1a8ac9ce33ed75e0e7c83b9452a28df2",
@@ -191,18 +191,18 @@
       "byteLength": 369422
     },
     "opt-youtube_tv_direct": {
-      "hash": "83217ead980bd0777d8d63f3a20a6705a3d57a966e49c28c0820a5e1314d0099",
+      "hash": "d60999d590658fdaec5b9a4498a0bcfb7762c42cd60fd7a4d6567a17976248d1",
       "url": "https://tv.youtube.com/welcome/",
       "label": "YouTube TV (100+ channels)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 2222942
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 2222837
     },
     "opt-youtube_tv_promo": {
-      "hash": "83217ead980bd0777d8d63f3a20a6705a3d57a966e49c28c0820a5e1314d0099",
+      "hash": "d60999d590658fdaec5b9a4498a0bcfb7762c42cd60fd7a4d6567a17976248d1",
       "url": "https://tv.youtube.com/welcome/",
       "label": "YouTube TV — new user promo (3 months)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 2222942
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 2222837
     },
     "opt-amcplus_direct": {
       "hash": "cf73ad9cfcec5e83d948e3d4673e312088bb131ae1b0a23eb7a91b27a13c15a2",
@@ -226,73 +226,73 @@
       "byteLength": 418840
     },
     "opt-disney_direct": {
-      "hash": "190d9d0dd5cb4220f9c9065d38b9aebd766bb6676f787c078d89e6582625d2e1",
+      "hash": "64efb5fecfdd52b7eebfdb5ae5806ba8d0b0bd14b10a8933f20d06fa82d879f9",
       "url": "https://www.disneyplus.com/commerce/cadence?package=disney_duo_basic",
       "label": "Disney+ (With Ads)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 7118489
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 7118503
     },
     "opt-disney_hulu_max_bundle": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Disney+, Hulu, HBO Max Bundle (With Ads)",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-fubo_direct": {
-      "hash": "f1a29d623eb43e1861d1472f4de9ae3e034186c75b08a76cc475da1c0eedbcbf",
+      "hash": "167d9dfa2e8b9450f10daaf4aefa086e0f21916d424a12c457e769154d403ce1",
       "url": "https://www.fubo.tv/welcome/plans",
       "label": "Fubo Pro",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 1001947
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 974809
     },
     "opt-hulu_direct": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Hulu (With Ads)",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-hulu_hbomax_addon": {
-      "hash": "75415b0a8b87327da70fde9769c961c84a35b717fc75aca3f3b8048d1e9c2676",
+      "hash": "814bcf61df98e7f762d818f3e2b44edb8b2daae36b319acf70f6ac94e1fab15d",
       "url": "https://www.hulu.com/hbomax",
       "label": "HBO Max on Hulu (add-on)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 343890
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 343917
     },
     "opt-disney_hulu_bundle_premium": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Disney+, Hulu Bundle (No Ads)",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-disney_hulu_espn_select_bundle": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Disney+, Hulu, ESPN Select Bundle",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-disney_hulu_espn_select_bundle_premium": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Disney+, Hulu, ESPN Select Bundle (No Ads)",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-disney_hulu_espn_unlimited_bundle_premium": {
-      "hash": "c1a5402db0682293883842c310b58a477217d633e2f68c8745407c472cc9179e",
+      "hash": "3b359651af6283f6db1f921f5f5a64d2cc2fbf812eedbdee2d23178b03e7b9fe",
       "url": "https://www.hulu.com/welcome",
       "label": "Disney+, Hulu, ESPN Unlimited Bundle (No Ads)",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 312171
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 312083
     },
     "opt-disney_hulu_max_bundle_no_ads": {
-      "hash": "c5c8eb2a353ea46bd14d3e09834607640a2f7f91e9c4b97d2944bf5fac7b2dc8",
+      "hash": "527a09d04689c802604304c22f9e5787a173e0a79ccd08adc57f34bc75b18052",
       "url": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost",
       "label": "Disney+, Hulu, HBO Max Bundle (No Ads)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
       "byteLength": 81651
     },
     "opt-espn_select_direct": {
@@ -310,59 +310,59 @@
       "byteLength": 1014671
     },
     "opt-fubo_sports_news_direct": {
-      "hash": "f1a29d623eb43e1861d1472f4de9ae3e034186c75b08a76cc475da1c0eedbcbf",
+      "hash": "167d9dfa2e8b9450f10daaf4aefa086e0f21916d424a12c457e769154d403ce1",
       "url": "https://www.fubo.tv/welcome/plans",
       "label": "Fubo Sports + News",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 1001947
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 974809
     },
     "opt-fubo_elite_direct": {
-      "hash": "f1a29d623eb43e1861d1472f4de9ae3e034186c75b08a76cc475da1c0eedbcbf",
+      "hash": "167d9dfa2e8b9450f10daaf4aefa086e0f21916d424a12c457e769154d403ce1",
       "url": "https://www.fubo.tv/welcome/plans",
       "label": "Fubo Elite",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 1001947
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 974809
     },
     "opt-fubo_premier_direct": {
-      "hash": "f1a29d623eb43e1861d1472f4de9ae3e034186c75b08a76cc475da1c0eedbcbf",
+      "hash": "167d9dfa2e8b9450f10daaf4aefa086e0f21916d424a12c457e769154d403ce1",
       "url": "https://www.fubo.tv/welcome/plans",
       "label": "Fubo Premier",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 1001947
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 974809
     },
     "opt-fubo_latino_direct": {
-      "hash": "f1a29d623eb43e1861d1472f4de9ae3e034186c75b08a76cc475da1c0eedbcbf",
+      "hash": "167d9dfa2e8b9450f10daaf4aefa086e0f21916d424a12c457e769154d403ce1",
       "url": "https://www.fubo.tv/welcome/plans",
       "label": "Fubo Latino",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 1001947
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 974809
     },
     "opt-fubo_pro_promo": {
-      "hash": "f1a29d623eb43e1861d1472f4de9ae3e034186c75b08a76cc475da1c0eedbcbf",
+      "hash": "167d9dfa2e8b9450f10daaf4aefa086e0f21916d424a12c457e769154d403ce1",
       "url": "https://www.fubo.tv/welcome/plans",
       "label": "Fubo Pro — first month promo",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 1001947
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 974809
     },
     "opt-hulu_no_ads_direct": {
-      "hash": "c5c8eb2a353ea46bd14d3e09834607640a2f7f91e9c4b97d2944bf5fac7b2dc8",
+      "hash": "527a09d04689c802604304c22f9e5787a173e0a79ccd08adc57f34bc75b18052",
       "url": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost",
       "label": "Hulu (No Ads)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
       "byteLength": 81651
     },
     "opt-hulu_live_tv_no_ads_direct": {
-      "hash": "c5c8eb2a353ea46bd14d3e09834607640a2f7f91e9c4b97d2944bf5fac7b2dc8",
+      "hash": "527a09d04689c802604304c22f9e5787a173e0a79ccd08adc57f34bc75b18052",
       "url": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost#live-tv",
       "label": "Hulu + Live TV (No Ads)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
       "byteLength": 81651
     },
     "opt-hulu_live_tv_only_direct": {
-      "hash": "c5c8eb2a353ea46bd14d3e09834607640a2f7f91e9c4b97d2944bf5fac7b2dc8",
+      "hash": "527a09d04689c802604304c22f9e5787a173e0a79ccd08adc57f34bc75b18052",
       "url": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost#live-tv",
       "label": "Hulu Live TV Only",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
       "byteLength": 81651
     },
     "opt-max_standard_direct": {
@@ -373,180 +373,180 @@
       "byteLength": 499451
     },
     "opt-netflix_standard_direct": {
-      "hash": "dfa8f4b2aa787f8ef52b61aeea7d025f9f85e2dc8ecdf246ad9828c582ae577f",
+      "hash": "327d35ecab01f3e939f5827e412552a401897517b03866d3416e682f70b0c809",
       "url": "https://www.netflix.com/signup",
       "label": "Netflix Standard",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 447600
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 447537
     },
     "opt-netflix_premium_direct": {
-      "hash": "dfa8f4b2aa787f8ef52b61aeea7d025f9f85e2dc8ecdf246ad9828c582ae577f",
+      "hash": "327d35ecab01f3e939f5827e412552a401897517b03866d3416e682f70b0c809",
       "url": "https://www.netflix.com/signup",
       "label": "Netflix Premium",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 447600
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 447537
     },
     "opt-paramount_premium_direct": {
-      "hash": "139af6e2de11a62659874f1e141bf8202dd0dffd7fbd7e2772165fe79fc4ed8f",
+      "hash": "2feb5415dc13db60b8a2dc5daaa0d5f79b73168fcad495f41b8531a893d4776d",
       "url": "https://www.paramountplus.com/",
       "label": "Paramount+ Premium (with SHOWTIME)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 487636
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 487679
     },
     "opt-peacock_select_direct": {
-      "hash": "288393bfcc994b23b3d5bfe5e2692f019943aa5d134a78d468f264db2c4e1192",
+      "hash": "1b9c7c7a89f108182ddd50e682960ab7ffcab90437607f7e4c56cd9d740ae27f",
       "url": "https://www.peacocktv.com/plans/all-monthly",
       "label": "Peacock Select",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 454760
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 454695
     },
     "opt-peacock_premium_plus_direct": {
-      "hash": "288393bfcc994b23b3d5bfe5e2692f019943aa5d134a78d468f264db2c4e1192",
+      "hash": "1b9c7c7a89f108182ddd50e682960ab7ffcab90437607f7e4c56cd9d740ae27f",
       "url": "https://www.peacocktv.com/plans/all-monthly",
       "label": "Peacock Premium Plus",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 454760
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 454695
     },
     "opt-peacock_apple_tv_bundle": {
-      "hash": "b2947decf0b9308987e365ad8cebd439157351fec01158a61e063a4706964f39",
+      "hash": "10de0702690f6504c8c105d6eecdd2a4c97350d975aeffbe1a57e477dd740f1d",
       "url": "https://www.peacocktv.com/",
       "label": "Apple TV + Peacock bundle",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 993515
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 998722
     },
     "opt-prime_membership_video": {
-      "hash": "cb7dd592c93e14594b8ad23386098320d845d41c852dd6e7af3f98979019c5c6",
+      "hash": "100184ea461039ff07f934d591ce416431a733aae7de85f8ebfb6076705a58b3",
       "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
       "label": "Prime Video via Amazon Prime",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 326453
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 309759
     },
     "opt-prime_video_direct": {
-      "hash": "cb7dd592c93e14594b8ad23386098320d845d41c852dd6e7af3f98979019c5c6",
+      "hash": "100184ea461039ff07f934d591ce416431a733aae7de85f8ebfb6076705a58b3",
       "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
       "label": "Prime Video standalone",
-      "fetchedAt": "2026-12-15T12:27:44.714Z",
-      "byteLength": 326453
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 309759
     },
     "opt-sling_blue_3mo_prepay": {
-      "hash": "74406319caf3ad968858818243a3309750a380b6b8b3d0b599bab45763e1e8e5",
+      "hash": "bd76647113c8693e780cf2ca0e155674044be689f9257cb5ac737190738e5e5c",
       "url": "https://www.sling.com/service/prepay",
       "label": "Sling Blue — 3-month prepay",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 147150
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 147219
     },
     "opt-sling_orange_blue_direct": {
-      "hash": "d5bd899de9af2315812c59c593cab989bbe1aaa4895ba93b64f2de6539d09648",
+      "hash": "f3bb5ab93d08d5a390611ddc00d77121c6dd2c3c60231bdb74acd1b3a314d16d",
       "url": "https://www.sling.com/service/sling-orange-and-blue",
       "label": "Sling Orange & Blue (monthly)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 210157
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 210226
     },
     "opt-sling_orange_blue_3mo_prepay": {
-      "hash": "d5bd899de9af2315812c59c593cab989bbe1aaa4895ba93b64f2de6539d09648",
+      "hash": "f3bb5ab93d08d5a390611ddc00d77121c6dd2c3c60231bdb74acd1b3a314d16d",
       "url": "https://www.sling.com/service/sling-orange-and-blue",
       "label": "Sling Orange & Blue — 3-month prepay",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 210157
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 210226
     },
     "opt-sling_orange_blue_sports_extra_direct": {
-      "hash": "d5bd899de9af2315812c59c593cab989bbe1aaa4895ba93b64f2de6539d09648",
+      "hash": "f3bb5ab93d08d5a390611ddc00d77121c6dd2c3c60231bdb74acd1b3a314d16d",
       "url": "https://www.sling.com/service/sling-orange-and-blue",
       "label": "Sling Orange & Blue + Sports Extra (monthly)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 210157
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 210226
     },
     "opt-sling_orange_blue_sports_extra_3mo_prepay": {
-      "hash": "d5bd899de9af2315812c59c593cab989bbe1aaa4895ba93b64f2de6539d09648",
+      "hash": "f3bb5ab93d08d5a390611ddc00d77121c6dd2c3c60231bdb74acd1b3a314d16d",
       "url": "https://www.sling.com/service/sling-orange-and-blue",
       "label": "Sling Orange & Blue + Sports Extra — 3-month prepay",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 210157
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 210226
     },
     "opt-sling_orange_blue_news_extra_direct": {
-      "hash": "d5bd899de9af2315812c59c593cab989bbe1aaa4895ba93b64f2de6539d09648",
+      "hash": "f3bb5ab93d08d5a390611ddc00d77121c6dd2c3c60231bdb74acd1b3a314d16d",
       "url": "https://www.sling.com/service/sling-orange-and-blue",
       "label": "Sling Orange & Blue + News Extra (monthly)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 210157
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 210226
     },
     "opt-sling_orange_blue_news_extra_3mo_prepay": {
-      "hash": "d5bd899de9af2315812c59c593cab989bbe1aaa4895ba93b64f2de6539d09648",
+      "hash": "f3bb5ab93d08d5a390611ddc00d77121c6dd2c3c60231bdb74acd1b3a314d16d",
       "url": "https://www.sling.com/service/sling-orange-and-blue",
       "label": "Sling Orange & Blue + News Extra — 3-month prepay",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 210157
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 210226
     },
     "opt-sling_orange_3mo_prepay": {
-      "hash": "74406319caf3ad968858818243a3309750a380b6b8b3d0b599bab45763e1e8e5",
+      "hash": "bd76647113c8693e780cf2ca0e155674044be689f9257cb5ac737190738e5e5c",
       "url": "https://www.sling.com/service/prepay",
       "label": "Sling Orange — 3-month prepay",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 147150
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 147219
     },
     "opt-sling_select_3mo_prepay": {
-      "hash": "74406319caf3ad968858818243a3309750a380b6b8b3d0b599bab45763e1e8e5",
+      "hash": "bd76647113c8693e780cf2ca0e155674044be689f9257cb5ac737190738e5e5c",
       "url": "https://www.sling.com/service/prepay",
       "label": "Sling Select — 3-month prepay",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 147150
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 147219
     },
     "opt-starz_annual_prepay": {
-      "hash": "d52c3960d6b5f1cdd8ff5d4e561be2af1ab4620933347be047eeac7a9e3ffde2",
+      "hash": "82713172773cccfc2d3496217fb9b50a54ef4cc00674ebfa594df903e69cbf16",
       "url": "https://www.starz.com/us/en/buy",
       "label": "STARZ (annual prepay)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
       "byteLength": 100640
     },
     "opt-tmobile_netflix_premium_upgrade": {
-      "hash": "541ad0dcd93ea5e41c8887826b679a693d7f4f6612ffab470ae02f1528133a2b",
+      "hash": "ef4766cd3379016b6187efba1e23e3783293d78998c1a2f2e84f4838a0cacecd",
       "url": "https://www.t-mobile.com/tv-streaming/netflix-on-us",
       "label": "T-Mobile Netflix Premium upgrade",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 545855
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 545849
     },
     "opt-xfinity_streamsaver_peacock_netflix_max": {
-      "hash": "56a8d460b7320551bd5ea82c560c3d0e57e2439ed46344b973f7b6d6f774ce11",
+      "hash": "379267d3902de4b5110f6203f41398924f701a2fb9584f3c9658de47db410fcd",
       "url": "https://www.xfinity.com/learn/digital-cable-tv/streaming-services",
       "label": "Xfinity StreamSaver: Peacock, Netflix, HBO Max",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 458091
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 451984
     },
     "opt-xfinity_streamsaver_peacock_netflix_disney_hulu_max": {
-      "hash": "56a8d460b7320551bd5ea82c560c3d0e57e2439ed46344b973f7b6d6f774ce11",
+      "hash": "379267d3902de4b5110f6203f41398924f701a2fb9584f3c9658de47db410fcd",
       "url": "https://www.xfinity.com/learn/digital-cable-tv/streaming-services",
       "label": "Xfinity StreamSaver: Peacock, Netflix, Disney+, Hulu, HBO Max",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 458091
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 451984
     },
     "opt-xfinity_streamsaver_peacock_netflix_apple_disney_hulu_max": {
-      "hash": "56a8d460b7320551bd5ea82c560c3d0e57e2439ed46344b973f7b6d6f774ce11",
+      "hash": "379267d3902de4b5110f6203f41398924f701a2fb9584f3c9658de47db410fcd",
       "url": "https://www.xfinity.com/learn/digital-cable-tv/streaming-services",
       "label": "Xfinity StreamSaver: Peacock, Netflix, Apple TV+, Disney+, Hulu, HBO Max",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 458091
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 451984
     },
     "opt-xfinity_streamsaver_peacock_netflix_apple_max_now_tv": {
-      "hash": "56a8d460b7320551bd5ea82c560c3d0e57e2439ed46344b973f7b6d6f774ce11",
+      "hash": "379267d3902de4b5110f6203f41398924f701a2fb9584f3c9658de47db410fcd",
       "url": "https://www.xfinity.com/learn/digital-cable-tv/streaming-services",
       "label": "Xfinity StreamSaver: Peacock, Netflix, Apple TV+, HBO Max, NOW TV",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 458091
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 451984
     },
     "opt-youtube_tv_sports_direct": {
-      "hash": "83217ead980bd0777d8d63f3a20a6705a3d57a966e49c28c0820a5e1314d0099",
+      "hash": "d60999d590658fdaec5b9a4498a0bcfb7762c42cd60fd7a4d6567a17976248d1",
       "url": "https://tv.youtube.com/welcome/",
       "label": "YouTube TV Sports Plan (30+ channels)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 2222942
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 2222837
     },
     "opt-youtube_tv_sports_promo": {
-      "hash": "83217ead980bd0777d8d63f3a20a6705a3d57a966e49c28c0820a5e1314d0099",
+      "hash": "d60999d590658fdaec5b9a4498a0bcfb7762c42cd60fd7a4d6567a17976248d1",
       "url": "https://tv.youtube.com/welcome/",
       "label": "YouTube TV Sports Plan — new user promo (12 months)",
-      "fetchedAt": "2026-12-21T22:51:09.840Z",
-      "byteLength": 2222942
+      "fetchedAt": "2026-12-29T00:27:20.248Z",
+      "byteLength": 2222837
     }
   },
-  "updatedAt": "2026-12-21T22:51:09.840Z"
+  "updatedAt": "2026-12-29T00:27:20.248Z"
 }
